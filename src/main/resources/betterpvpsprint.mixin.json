@@ -1,0 +1,12 @@
+{
+    "required": true,
+    "package": "com.Ritesh.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [],
+    "client": [
+        "client.ExampleClientMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

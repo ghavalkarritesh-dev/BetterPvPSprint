@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "betterpvpsprint",
+  "version": "${version}",
+  "name": "BetterPvPSprint",
+  "description": "Client-side Fabric mod that adds toggleable auto sprint with separate land and water controls, a custom keybind category, and automatic sprint handling based on movement, hunger, and environment, including diagonal movement support.",
+  "authors": [
+    "RITESH_911"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/betterpvpsprint"
+  },
+  "license": "MIT",
+  "icon": "assets/betterpvpsprint/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.Ritesh.BetterPvPSprintClient"
+    ]
+  },
+ "mixins": [
+    "betterpvpsprint.mixin.json"
+],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
