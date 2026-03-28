@@ -1,32 +1,31 @@
-# Auto-sprint
+# BetterPvPSprint
 
-Auto-sprint fuer Minecraft 1.21.11 (Fabric). Der Spieler sprintet automatisch, solange die Mod aktiv ist und genug Hunger vorhanden ist.
+A lightweight client-side Fabric mod for Minecraft 1.21.11 that gives you full control over sprinting in PvP and survival scenarios.
 
-Kurzbeschreibung: Auto-sprint ist eine kleine Fabric-Mod, die das Sprinten automatisch steuert, per Hotkey umschaltbar ist und den Status im Spiel anzeigt.
+## Features
+- Toggle auto-sprint on/off with a keybind (default: Z)
+- Separate water sprint toggle (default: V)
+- Sprint stops automatically when hunger is below 7
+- No sprinting in boats or vehicles
+- Water sprint only activates when actually moving, not floating
+- Status shown in action bar when toggling
+- Settings persist across deaths and restarts
 
-## Funktionen
-- Hotkey zum Ein/Aus (Standard: Y)
-- Statusanzeige im Action Bar beim Umschalten (AN/AUS)
-- Zustand bleibt nach Neustart erhalten
-- Sprint nur bei Hunger-Level >= 7
-
-## Voraussetzungen
-- Fabric Loader
+## Requirements
+- Fabric Loader 0.18.4+
 - Fabric API
 - Java 21
+- Minecraft 1.21.11
 
-## Konfiguration
-Die Datei wird im Fabric-Config-Ordner gespeichert:
-
+## Building
 ```
-config/auto-sprint.json
-```
-
-## Bauen
-
-```
-./gradlew build
+gradlew build
 ```
 
-## Hotkey aendern
-In Minecraft unter Steuerung nach "Auto-sprint" suchen und den Toggle-Key anpassen.
+## Keybinds
+Find these in Minecraft Controls under **BetterPvPSprint**:
+- **Toggle Sprint** — default: Z
+- **Toggle Water Sprint** — default: V
+
+## License
+MIT
