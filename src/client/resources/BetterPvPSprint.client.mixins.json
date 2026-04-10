@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.Ritesh.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"betterpvpsprintClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
