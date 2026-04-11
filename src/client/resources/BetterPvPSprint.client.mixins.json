@@ -1,0 +1,13 @@
+{
+    "required": true,
+    "package": "com.Ritesh.mixin.client",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [],
+    "client": [
+        "ExampleClientMixin",
+        "AttackMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
